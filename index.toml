@@ -22,7 +22,11 @@ hash = "983454c0729a96b5e137b451d9f3e834f1e718e1d8e8511281aa8ddd0a35d5c3"
 
 [[files]]
 file = "config/Veinminer/settings.json"
-hash = "7444736db196182552f80b7bd8ce0763d3fd02097d5be537c01e7ccd12dae82f"
+hash = "b9a573b32635230dd368c414804781c5c36316da66609b8f8acd05b487f24589"
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "c0f0e4b3c1a6e00ba532a384e62092fc6e1af0d2abe89bc2c0d2a988cac85d1a"
 
 [[files]]
 file = "config/ledger.toml"
@@ -111,6 +115,11 @@ metafile = true
 [[files]]
 file = "mods/daily-quests.pw.toml"
 hash = "a65798cb7d5c01015dbba34e95b09f359368a7bf0258825f54de15063dbdbbbd"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "1000d40f2c072ae38566ba4847c8149bb5a7fa3f169efacb5cc67782a704f22e"
 metafile = true
 
 [[files]]
