@@ -1,0 +1,53 @@
+[
+    {
+        "name": "Ores",
+        "blocks": [
+            "#c:ores",
+            "minecraft:amethyst_cluster",
+            "minecraft:gilded_blackstone",
+            "minecraft:glowstone"
+        ],
+        "tools": [
+            "#minecraft:pickaxes"
+        ],
+        "override": {
+            "cooldown": null,
+            "mustSneak": null,
+            "delay": null,
+            "maxChain": 32,
+            "needCorrectTool": true,
+            "searchRadius": 1,
+            "permissionRestricted": null,
+            "decreaseDurability": true,
+            "hungerPerBlock": 0.02,
+            "miningSpeedModifier": null,
+            "separateGroupMining": null,
+            "minEnchantLevel": null
+        }
+    },
+    {
+        "name": "Logs",
+        "blocks": [
+            "#minecraft:logs",
+            "minecraft:mangrove_roots",
+            "minecraft:muddy_mangrove_roots"
+        ],
+        "tools": [
+            "#minecraft:axes"
+        ],
+        "override": {
+            "cooldown": null,
+            "mustSneak": null,
+            "delay": null,
+            "maxChain": 48,
+            "needCorrectTool": true,
+            "searchRadius": 1,
+            "permissionRestricted": null,
+            "decreaseDurability": true,
+            "hungerPerBlock": 0.02,
+            "miningSpeedModifier": null,
+            "separateGroupMining": null,
+            "minEnchantLevel": null
+        }
+    }
+]

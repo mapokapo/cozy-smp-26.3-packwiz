@@ -1,6 +1,54 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/EasyAuth/extended.conf"
+hash = "e487fbd9cf5a1e3d352692c89e0c329deacaf4e45e7e49d86bf96937430e1611"
+
+[[files]]
+file = "config/EasyAuth/main.conf"
+hash = "5952a762128a91f8d7745a72ee55eaf44716ef1fd98d09284d8990c9cb243bcd"
+
+[[files]]
+file = "config/EssentialCommands.properties"
+hash = "69062e779da1197a8238a4644dc10439ecc6f1b7fc411e83739622d75929a6ec"
+
+[[files]]
+file = "config/Veinminer/blocks.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/Veinminer/groups.json"
+hash = "983454c0729a96b5e137b451d9f3e834f1e718e1d8e8511281aa8ddd0a35d5c3"
+
+[[files]]
+file = "config/Veinminer/settings.json"
+hash = "7444736db196182552f80b7bd8ce0763d3fd02097d5be537c01e7ccd12dae82f"
+
+[[files]]
+file = "config/ledger.toml"
+hash = "2a53548a874df6a683b14f74f05951360d202735262f4db27d894e60f39337bf"
+
+[[files]]
+file = "config/serilum/dailyquests.json"
+hash = "775ab95b249d08518a6381e80dcb334a51d299544378b0304a78ccbb6f85a131"
+
+[[files]]
+file = "config/serilum/doubledoors.json"
+hash = "2e0dd40f34faebea4786f63455262729ba869c44436e74836d36ad461123840d"
+
+[[files]]
+file = "config/universal-graves/config.json"
+hash = "8bfb9e08179d90e0d312b76b48d05315de285db4e65a99de9e42be2cac9c7139"
+
+[[files]]
+file = "config/voicechat/voicechat-server.properties"
+hash = "9b91514d05b49af4903e0f50ab6a5d4258403256a7bb9768fb22b07639839637"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "eb8f78159ba6fc464453451cbb6d0568e533a36f5b1550a6a9f908efa5bd8282"
+
+[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "3e06d8f5010bf19f8414123a85d29eab9123497be3538ec3faa7117874f43ec2"
 metafile = true

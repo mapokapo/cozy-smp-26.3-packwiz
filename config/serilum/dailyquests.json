@@ -1,0 +1,163 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Daily Quests -> Config",
+	"Enable Daily Quests": {
+		"//": "Whether Daily Quests is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"newQuestGenerateTimeInTicks": {
+		"//": "At what time new quests should generate. Default is sunrise, at 20 ticks. min: 0, max: 24,000",
+		"value": 20
+	},
+	"defaultTotalQuestCount": {
+		"//": "How many daily quests should be generated for a player. min: 1, max: 5",
+		"value": 3
+	},
+	"maximumQuestReRollsPerDay": {
+		"//": "The maximum amount of quest re-rolls a player has each day. Resets during 'newQuestGenerateTimeInTicks'. min: 0, max: 1,000",
+		"value": 2
+	},
+	"allowReRollingCompletedQuests": {
+		"//": "If completed quests should be able to be re-rolled.",
+		"value": false
+	},
+	"useQuestCompletionItemLootTables": {
+		"//": "If the dailyquests loot tables '1th_quest', '10th_quest', '50th_quest' and '100th_quest' should be used.",
+		"value": true
+	},
+	"giveExperienceOnQuestCompletion": {
+		"//": "Whether experience should be given to the player upon completing a quest, based on the task difficulty.",
+		"value": true
+	},
+	"questCompletionExperienceModifier": {
+		"//": "Can be used to decrease/increase the amount of experience given when completing quests. min: 0, max: 100",
+		"value": 1.0
+	},
+	"sendSummaryToPlayerOnQuestCompletion": {
+		"//": "If a summary should be sent to the player upon quest completion, containing information about the reward and how many quests completed.",
+		"value": true
+	},
+	"broadcastMessageOnCompletion": {
+		"//": "Whether a message should be broadcasted whenever a player completes a quest.",
+		"value": true
+	},
+	"broadcastMessageColourIndex": {
+		"//": "0: black, 1: dark_blue, 2: dark_green, 3: dark_aqua, 4: dark_red, 5: dark_purple, 6: gold, 7: gray, 8: dark_gray, 9: blue, 10: green, 11: aqua, 12: red, 13: light_purple, 14: yellow, 15: white min: 0, max: 15",
+		"value": 6
+	},
+	"spawnFireworksOnQuestCompletion": {
+		"//": "Whether fireworks should be set off at a players location when a quest is completed.",
+		"value": false
+	},
+	"disableGUIQuestListEntirely": {
+		"//": "Disabled by default. Can be used to disable all GUI elements. Instead, you can use the /dailyquests or /dq commands.",
+		"value": false
+	},
+	"showQuestIntroductionScreenFirstLogin": {
+		"//": "If an introduction to daily quests should be shown in the quest list area on the first day.",
+		"value": true
+	},
+	"questListDrawTextShadow": {
+		"//": "If the quest list text displayed should have a shadow drawn below it.",
+		"value": true
+	},
+	"questListVerticalOffset": {
+		"//": "The vertical (y) offset of the quest list. min: 0, max: 3,000",
+		"value": 5
+	},
+	"questListHorizontalOffset": {
+		"//": "The horizontal (x) offset of the quest list. min: -3,000, max: 3,000",
+		"value": 0
+	},
+	"lowerQuestListWhenPlayerHasEffects": {
+		"//": "Whether the quest list in the GUI should be lowered when the player has potion effects to prevent overlap.",
+		"value": true
+	},
+	"lowerQuestListWhenBedrockifyModSaves": {
+		"//": "Whether the quest list in the GUI should be lowered when bedrockify is installed and the game is saving.",
+		"value": true
+	},
+	"enableBlockArrowQuests": {
+		"//": "Whether the quests with the type BlockArrow should be randomly chosen.",
+		"value": true
+	},
+	"enableBreedMobQuests": {
+		"//": "Whether the quests with the type BreedMob should be randomly chosen.",
+		"value": true
+	},
+	"enableBrewPotionQuests": {
+		"//": "Whether the quests with the type BrewPotion should be randomly chosen.",
+		"value": true
+	},
+	"enableCatchFishQuests": {
+		"//": "Whether the quests with the type CatchFish should be randomly chosen.",
+		"value": true
+	},
+	"enableCollectHoneyQuests": {
+		"//": "Whether the quests with the type CollectHoney should be randomly chosen.",
+		"value": true
+	},
+	"enableCompleteRaidQuests": {
+		"//": "Whether the quests with the type CompleteRaid should be randomly chosen.",
+		"value": true
+	},
+	"enableCraftItemQuests": {
+		"//": "Whether the quests with the type CraftItem should be randomly chosen.",
+		"value": true
+	},
+	"enableEnchantItemQuests": {
+		"//": "Whether the quests with the type EnchantItem should be randomly chosen.",
+		"value": true
+	},
+	"enableExploreBiomeQuests": {
+		"//": "Whether the quests with the type ExploreBiome should be randomly chosen.",
+		"value": true
+	},
+	"enableGainLevelQuests": {
+		"//": "Whether the quests with the type GainLevel should be randomly chosen.",
+		"value": true
+	},
+	"enableHarvestBlockQuests": {
+		"//": "Whether the quests with the type HarvestBlock should be randomly chosen.",
+		"value": true
+	},
+	"enableHarvestCropQuests": {
+		"//": "Whether the quests with the type HarvestCrop should be randomly chosen.",
+		"value": true
+	},
+	"enableIgniteCreeperQuests": {
+		"//": "Whether the quests with the type IgniteCreeper should be randomly chosen.",
+		"value": true
+	},
+	"enableReflectGhastQuests": {
+		"//": "Whether the quests with the type ReflectGhast should be randomly chosen.",
+		"value": true
+	},
+	"enableShearSheepQuests": {
+		"//": "Whether the quests with the type ShearSheep should be randomly chosen.",
+		"value": true
+	},
+	"enableSlayMobQuests": {
+		"//": "Whether the quests with the type SlayMob should be randomly chosen.",
+		"value": true
+	},
+	"enableSmeltItemQuests": {
+		"//": "Whether the quests with the type SmeltItem should be randomly chosen.",
+		"value": true
+	},
+	"enableTameAnimalQuests": {
+		"//": "Whether the quests with the type TameAnimal should be randomly chosen.",
+		"value": true
+	},
+	"enableTradeVillagerQuests": {
+		"//": "Whether the quests with the type TradeVillager should be randomly chosen.",
+		"value": true
+	},
+	"enableTravelDistanceQuests": {
+		"//": "Whether the quests with the type TravelDistance should be randomly chosen.",
+		"value": true
+	},
+	"enableUseItemQuests": {
+		"//": "Whether the quests with the type UseItem should be randomly chosen.",
+		"value": true
+	}
+}
