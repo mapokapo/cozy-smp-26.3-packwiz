@@ -1,0 +1,13 @@
+name = "Universal Graves"
+filename = "graves-3.13.0+26.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/yn9u3ypm/versions/r9hY06vQ/graves-3.13.0%2B26.3.jar"
+hash-format = "sha1"
+hash = "b18202703051275d9d4f7f7ddab18e54a21d14f5"
+
+[update]
+[update.modrinth]
+mod-id = "yn9u3ypm"
+version = "r9hY06vQ"

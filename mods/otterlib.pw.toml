@@ -1,0 +1,13 @@
+name = "OtterLib"
+filename = "otterlib-0.4.0.2+26.3-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zVVpzurY/versions/EZmdLF7S/otterlib-0.4.0.2%2B26.3-fabric.jar"
+hash-format = "sha1"
+hash = "1079f41d140630ff8136a73164d1dfac4e0f711a"
+
+[update]
+[update.modrinth]
+mod-id = "zVVpzurY"
+version = "EZmdLF7S"

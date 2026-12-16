@@ -1,0 +1,13 @@
+name = "Chunky"
+filename = "Chunky-Fabric-1.5.116.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/fALzjamp/versions/4TTPJJVn/Chunky-Fabric-1.5.116.jar"
+hash-format = "sha1"
+hash = "01d379fb671fbb58c74f9e622716b6e39a534cfe"
+
+[update]
+[update.modrinth]
+mod-id = "fALzjamp"
+version = "4TTPJJVn"

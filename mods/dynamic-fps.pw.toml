@@ -1,0 +1,13 @@
+name = "Dynamic FPS"
+filename = "dynamic-fps-3.11.11+minecraft-26.3.0-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LQ3K71Q1/versions/czyFT0J7/dynamic-fps-3.11.11%2Bminecraft-26.3.0-fabric.jar"
+hash-format = "sha1"
+hash = "dd0536ac827ea64e78748551a753f20a390d214c"
+
+[update]
+[update.modrinth]
+mod-id = "LQ3K71Q1"
+version = "czyFT0J7"

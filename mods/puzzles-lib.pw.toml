@@ -1,0 +1,13 @@
+name = "Puzzles Lib"
+filename = "puzzleslib-v26.3.19-mc26.3.x+fabric.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/QAGBst4M/versions/DD11hxwX/puzzleslib-v26.3.19-mc26.3.x%2Bfabric.jar"
+hash-format = "sha1"
+hash = "55fda18d4f90799340ccc0c61769a9ea4e3a9495"
+
+[update]
+[update.modrinth]
+mod-id = "QAGBst4M"
+version = "DD11hxwX"

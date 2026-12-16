@@ -1,0 +1,13 @@
+name = "Shogi"
+filename = "shogi-fabric-26.3-26.3.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bi4iCmsw/versions/9gkJoFhj/shogi-fabric-26.3-26.3.0.3.jar"
+hash-format = "sha1"
+hash = "5a24c09a6b175c9fc2a0f4a9cab114c14e00aaa9"
+
+[update]
+[update.modrinth]
+mod-id = "bi4iCmsw"
+version = "9gkJoFhj"

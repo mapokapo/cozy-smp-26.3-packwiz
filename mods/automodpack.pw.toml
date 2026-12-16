@@ -1,0 +1,13 @@
+name = "AutoModpack"
+filename = "automodpack-5.0.0-rc.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/k68glP2e/versions/lgYdEPtE/automodpack-5.0.0-rc.9.jar"
+hash-format = "sha1"
+hash = "d2046b2a1dc149de344c2dad625de885db6075bc"
+
+[update]
+[update.modrinth]
+mod-id = "k68glP2e"
+version = "lgYdEPtE"

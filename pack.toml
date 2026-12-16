@@ -1,0 +1,13 @@
+name = "Cozy SMP 26.3"
+author = "mapokapo"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "cb107c66b5403a90ba922fe74d51de214e50adfdd67a5966ab2134f32450ca76"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

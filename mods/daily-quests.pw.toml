@@ -1,0 +1,13 @@
+name = "Daily Quests"
+filename = "dailyquests-26.3.0-5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/saq81j96/versions/Nz6ZDkEF/dailyquests-26.3.0-5.1.jar"
+hash-format = "sha1"
+hash = "96605c025501ae902214671ff4635ad819e4bb98"
+
+[update]
+[update.modrinth]
+mod-id = "saq81j96"
+version = "Nz6ZDkEF"

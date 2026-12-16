@@ -1,0 +1,13 @@
+name = "Mod Menu"
+filename = "modmenu-21.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar"
+hash-format = "sha1"
+hash = "fbab367242194b331a0b143e668a4bd6a0e30278"
+
+[update]
+[update.modrinth]
+mod-id = "mOgUt4GM"
+version = "l3vdx2pJ"

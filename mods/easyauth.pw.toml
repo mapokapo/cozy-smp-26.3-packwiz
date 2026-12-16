@@ -1,0 +1,13 @@
+name = "EasyAuth"
+filename = "easyauth-mc26.3-3.5.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/aZj58GfX/versions/YYhFd8wx/easyauth-mc26.3-3.5.3.jar"
+hash-format = "sha1"
+hash = "a41fdfc6f3bd0677e6d48235eaf01989e92aaa32"
+
+[update]
+[update.modrinth]
+mod-id = "aZj58GfX"
+version = "YYhFd8wx"

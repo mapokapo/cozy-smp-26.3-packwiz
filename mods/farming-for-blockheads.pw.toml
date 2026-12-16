@@ -1,0 +1,13 @@
+name = "Farming for Blockheads"
+filename = "farmingforblockheads-fabric-26.3-26.3.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4WJZr8JU/versions/7kObLd0R/farmingforblockheads-fabric-26.3-26.3.0.2.jar"
+hash-format = "sha1"
+hash = "c53b59d40564e69eb642d03fd0e335bbd2ea3c65"
+
+[update]
+[update.modrinth]
+mod-id = "4WJZr8JU"
+version = "7kObLd0R"

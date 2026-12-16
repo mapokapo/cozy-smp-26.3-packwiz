@@ -1,0 +1,13 @@
+name = "Essential Commands"
+filename = "essential_commands-0.42.0-mc26.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/6VdDUivB/versions/KANmt7ie/essential_commands-0.42.0-mc26.3.jar"
+hash-format = "sha1"
+hash = "756842068a4ce0f8ac5b0c8a7b21b5a14f869cb0"
+
+[update]
+[update.modrinth]
+mod-id = "6VdDUivB"
+version = "KANmt7ie"

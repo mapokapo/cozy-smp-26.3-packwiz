@@ -1,0 +1,13 @@
+name = "Balm"
+filename = "balm-fabric-26.3-26.3.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MBAkmtvl/versions/Y4W5Ikou/balm-fabric-26.3-26.3.0.4.jar"
+hash-format = "sha1"
+hash = "7599c1387c1f1076f9db1ec748d40afa2b943309"
+
+[update]
+[update.modrinth]
+mod-id = "MBAkmtvl"
+version = "Y4W5Ikou"

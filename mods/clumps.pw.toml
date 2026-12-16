@@ -1,0 +1,13 @@
+name = "Clumps"
+filename = "Clumps-fabric-26.3-26.3.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wnxd13zP/versions/J4I1wxJZ/Clumps-fabric-26.3-26.3.2.jar"
+hash-format = "sha1"
+hash = "86d6618f772320bb5e66b4696396a450d5cb845e"
+
+[update]
+[update.modrinth]
+mod-id = "Wnxd13zP"
+version = "J4I1wxJZ"

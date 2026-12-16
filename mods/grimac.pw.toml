@@ -1,0 +1,13 @@
+name = "Grim Anticheat"
+filename = "grimac-fabric-2.3.75-23fdef7.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/LJNGWSvH/versions/uudqUMX9/grimac-fabric-2.3.75-23fdef7.jar"
+hash-format = "sha512"
+hash = "33483ed5b6c95e45e18f253cd7401e3ed4bfe079656aaa4dafd8fdda50af6657933108879c275bf36a538c8c88c64682294ce9477a92e72b6d01e80e2eda9fa2"
+
+[update]
+[update.modrinth]
+mod-id = "LJNGWSvH"
+version = "uudqUMX9"

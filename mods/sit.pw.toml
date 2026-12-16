@@ -1,0 +1,13 @@
+name = "Sit!"
+filename = "sit!-1.2.6.4+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EsYqsGV4/versions/9zKJaj9v/sit%21-1.2.6.4%2B26.3.jar"
+hash-format = "sha1"
+hash = "9124091b2c0c0a6b4cf1c38842fd27835aa96e66"
+
+[update]
+[update.modrinth]
+mod-id = "EsYqsGV4"
+version = "9zKJaj9v"

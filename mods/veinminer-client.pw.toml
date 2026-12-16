@@ -1,0 +1,13 @@
+name = "VeinMiner Hotkey"
+filename = "veinminer-client-fabric-2.14.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/dxa0Bm8m/versions/FvTxZOV7/veinminer-client-fabric-2.14.1.jar"
+hash-format = "sha1"
+hash = "9022719dceef14262ba47740a1b8cc3ab0fc8e52"
+
+[update]
+[update.modrinth]
+mod-id = "dxa0Bm8m"
+version = "FvTxZOV7"

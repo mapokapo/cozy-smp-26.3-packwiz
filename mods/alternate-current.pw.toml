@@ -1,0 +1,13 @@
+name = "Alternate Current"
+filename = "alternate-current-mc26.3-1.9.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/r0v8vy1s/versions/nSBWPz6x/alternate-current-mc26.3-1.9.0.jar"
+hash-format = "sha1"
+hash = "1316efc4195fbf152f8521542bc2435bd588ddb6"
+
+[update]
+[update.modrinth]
+mod-id = "r0v8vy1s"
+version = "nSBWPz6x"
